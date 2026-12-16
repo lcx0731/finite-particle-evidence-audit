@@ -1,0 +1,628 @@
+{
+  "data": "Deterministic synthetic finite-state models; no real observations",
+  "arithmetic": "Exact rational probabilities and integer categorical tickets; floating logs and plots",
+  "positive_model": {
+    "initial": [
+      "1/2",
+      "1/2"
+    ],
+    "transition": [
+      [
+        "3/4",
+        "1/4"
+      ],
+      [
+        "1/4",
+        "3/4"
+      ]
+    ],
+    "likelihoods": [
+      [
+        "1/4",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "1/4"
+      ],
+      [
+        "1/3",
+        "2/3"
+      ]
+    ],
+    "evidence": "5/48",
+    "filtering": [
+      "2/5",
+      "3/5"
+    ]
+  },
+  "exact_results": [
+    {
+      "method": "bootstrap",
+      "particles": 1,
+      "outcomes": 6,
+      "peak_states": 6,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "5/1152",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "1/2",
+          "1/2"
+        ],
+        "mean_log_evidence": -2.4260151319598084,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.4,
+      "mean_log_ratio": -0.16425203348601736,
+      "state_1_filter_bias": -0.1
+    },
+    {
+      "method": "bootstrap",
+      "particles": 2,
+      "outcomes": 18,
+      "peak_states": 18,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "317/147456",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "1853/4096",
+          "2243/4096"
+        ],
+        "mean_log_evidence": -2.35255325396349,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.198125,
+      "mean_log_ratio": -0.09079015548969904,
+      "state_1_filter_bias": -0.052392578125
+    },
+    {
+      "method": "bootstrap",
+      "particles": 4,
+      "outcomes": 70,
+      "peak_states": 70,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "631/589824",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "391794398696761/917504000000000",
+          "525709601303239/917504000000000"
+        ],
+        "mean_log_evidence": -2.3095503212131474,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.09859375,
+      "mean_log_ratio": -0.047787222739356316,
+      "state_1_filter_bias": -0.027022006113064358
+    },
+    {
+      "method": "bootstrap",
+      "particles": 6,
+      "outcomes": 182,
+      "peak_states": 182,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "35/49152",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "160565678787965421198651832734546044277/383987393825429951910101647360000000000",
+          "223421715037464530711449814625453955723/383987393825429951910101647360000000000"
+        ],
+        "mean_log_evidence": -2.294017449311947,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.065625,
+      "mean_log_ratio": -0.032254350838155865,
+      "state_1_filter_bias": -0.01815351589631221
+    },
+    {
+      "method": "adapted",
+      "particles": 1,
+      "outcomes": 8,
+      "peak_states": 8,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "7/12288",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "73/175",
+          "102/175"
+        ],
+        "mean_log_evidence": -2.2871498703355884,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.0525,
+      "mean_log_ratio": -0.025386771861797275,
+      "state_1_filter_bias": -0.017142857142857144
+    },
+    {
+      "method": "adapted",
+      "particles": 2,
+      "outcomes": 27,
+      "peak_states": 27,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "59/196608",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "5729/14000",
+          "8271/14000"
+        ],
+        "mean_log_evidence": -2.2752569965158416,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.02765625,
+      "mean_log_ratio": -0.013493898042050478,
+      "state_1_filter_bias": -0.009214285714285715
+    },
+    {
+      "method": "adapted",
+      "particles": 4,
+      "outcomes": 120,
+      "peak_states": 120,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "121/786432",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "336343727899601/830615385600000",
+          "494271657700399/830615385600000"
+        ],
+        "mean_log_evidence": -2.2687596440395157,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.0141796875,
+      "mean_log_ratio": -0.006996545565724599,
+      "state_1_filter_bias": -0.004933178135920385
+    },
+    {
+      "method": "adapted",
+      "particles": 6,
+      "outcomes": 308,
+      "peak_states": 308,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "5/48",
+        "variance_evidence": "61/589824",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "5/48",
+        "mean_weighted_filter": [
+          "1/24",
+          "1/16"
+        ],
+        "mean_filter_given_survival": [
+          "15823800028065043033850242708507/39228469209263542802513920000000",
+          "23404669181198499768663677291493/39228469209263542802513920000000"
+        ],
+        "mean_log_evidence": -2.2664865073626053,
+        "mean_log_is_negative_infinity": false
+      },
+      "relative_variance": 0.00953125,
+      "mean_log_ratio": -0.004723408888814173,
+      "state_1_filter_bias": -0.0033754145147309907
+    }
+  ],
+  "zero_likelihood_results": [
+    {
+      "case": "early",
+      "method": "bootstrap",
+      "particles": 1,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "1/4",
+        "zero_evidence_probability": "1/2",
+        "mean_evidence_given_survival": "1",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    },
+    {
+      "case": "early",
+      "method": "bootstrap",
+      "particles": 2,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "1/8",
+        "zero_evidence_probability": "1/4",
+        "mean_evidence_given_survival": "2/3",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    },
+    {
+      "case": "early",
+      "method": "bootstrap",
+      "particles": 4,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "1/16",
+        "zero_evidence_probability": "1/16",
+        "mean_evidence_given_survival": "8/15",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    },
+    {
+      "case": "early",
+      "method": "bootstrap",
+      "particles": 6,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "1/24",
+        "zero_evidence_probability": "1/64",
+        "mean_evidence_given_survival": "32/63",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    },
+    {
+      "case": "early",
+      "method": "adapted",
+      "particles": 1,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "0",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "1/2",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": -0.6931471805599453,
+        "mean_log_is_negative_infinity": false
+      }
+    },
+    {
+      "case": "early",
+      "method": "adapted",
+      "particles": 2,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "0",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "1/2",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": -0.6931471805599453,
+        "mean_log_is_negative_infinity": false
+      }
+    },
+    {
+      "case": "early",
+      "method": "adapted",
+      "particles": 4,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "0",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "1/2",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": -0.6931471805599453,
+        "mean_log_is_negative_infinity": false
+      }
+    },
+    {
+      "case": "early",
+      "method": "adapted",
+      "particles": 6,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "0",
+        "zero_evidence_probability": "0",
+        "mean_evidence_given_survival": "1/2",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": -0.6931471805599453,
+        "mean_log_is_negative_infinity": false
+      }
+    },
+    {
+      "case": "late",
+      "method": "bootstrap",
+      "particles": 2,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "3/16",
+        "zero_evidence_probability": "3/8",
+        "mean_evidence_given_survival": "4/5",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    },
+    {
+      "case": "late",
+      "method": "adapted",
+      "particles": 2,
+      "moments": {
+        "mass": "1",
+        "mean_evidence": "1/2",
+        "variance_evidence": "1/8",
+        "zero_evidence_probability": "1/4",
+        "mean_evidence_given_survival": "2/3",
+        "mean_weighted_filter": [
+          "0",
+          "1/2"
+        ],
+        "mean_filter_given_survival": [
+          "0",
+          "1"
+        ],
+        "mean_log_evidence": null,
+        "mean_log_is_negative_infinity": true
+      }
+    }
+  ],
+  "monte_carlo_model": {
+    "initial": [
+      "1/3",
+      "1/3",
+      "1/3"
+    ],
+    "transition": [
+      [
+        "9/10",
+        "1/20",
+        "1/20"
+      ],
+      [
+        "1/20",
+        "9/10",
+        "1/20"
+      ],
+      [
+        "1/20",
+        "1/20",
+        "9/10"
+      ]
+    ],
+    "likelihoods": [
+      [
+        "4/5",
+        "1/10",
+        "1/10"
+      ],
+      [
+        "4/5",
+        "1/10",
+        "1/10"
+      ],
+      [
+        "4/5",
+        "1/10",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "4/5",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "4/5",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "4/5",
+        "1/10"
+      ],
+      [
+        "1/10",
+        "1/10",
+        "4/5"
+      ],
+      [
+        "1/10",
+        "1/10",
+        "4/5"
+      ],
+      [
+        "1/10",
+        "1/10",
+        "4/5"
+      ]
+    ],
+    "evidence": "382761838585071/3200000000000000000",
+    "filtering": [
+      "111570062444219/9186284126041704",
+      "289608913914349/9186284126041704",
+      "366046047903464/382761838585071"
+    ],
+    "seed_rule": "20261216 + 100000 * method_index + 1000 * particles + repetition",
+    "method_order": [
+      "bootstrap",
+      "adapted"
+    ]
+  },
+  "monte_carlo_results": [
+    {
+      "method": "bootstrap",
+      "particles": 4,
+      "replicates": 400,
+      "mean_evidence_ratio": 1.009624468110682,
+      "sample_relative_variance": 16.216003891434482,
+      "mean_ratio_mc_standard_error": 0.20134549840656038,
+      "mean_log_ratio": -3.388353038127162,
+      "mean_final_state_2_probability": 0.5444696969696969,
+      "extinct_runs": 0
+    },
+    {
+      "method": "bootstrap",
+      "particles": 16,
+      "replicates": 400,
+      "mean_evidence_ratio": 0.955024999361976,
+      "sample_relative_variance": 2.500770889733775,
+      "mean_ratio_mc_standard_error": 0.07906912940164725,
+      "mean_log_ratio": -1.3479716045762102,
+      "mean_final_state_2_probability": 0.8078403893702432,
+      "extinct_runs": 0
+    },
+    {
+      "method": "bootstrap",
+      "particles": 64,
+      "replicates": 400,
+      "mean_evidence_ratio": 1.0098223148460646,
+      "sample_relative_variance": 0.5658923571859887,
+      "mean_ratio_mc_standard_error": 0.03761290859485573,
+      "mean_log_ratio": -0.2546177751484182,
+      "mean_final_state_2_probability": 0.9429195744607379,
+      "extinct_runs": 0
+    },
+    {
+      "method": "adapted",
+      "particles": 4,
+      "replicates": 400,
+      "mean_evidence_ratio": 1.0353581505957938,
+      "sample_relative_variance": 1.95798206025837,
+      "mean_ratio_mc_standard_error": 0.06996395608201358,
+      "mean_log_ratio": -0.6860972149252401,
+      "mean_final_state_2_probability": 0.89375,
+      "extinct_runs": 0
+    },
+    {
+      "method": "adapted",
+      "particles": 16,
+      "replicates": 400,
+      "mean_evidence_ratio": 1.074534391701811,
+      "sample_relative_variance": 0.49838453531402227,
+      "mean_ratio_mc_standard_error": 0.0352981775490613,
+      "mean_log_ratio": -0.10445028761606633,
+      "mean_final_state_2_probability": 0.95484375,
+      "extinct_runs": 0
+    },
+    {
+      "method": "adapted",
+      "particles": 64,
+      "replicates": 400,
+      "mean_evidence_ratio": 1.0026379711976114,
+      "sample_relative_variance": 0.09485085311202865,
+      "mean_ratio_mc_standard_error": 0.015398932845495223,
+      "mean_log_ratio": -0.042394580702358534,
+      "mean_final_state_2_probability": 0.953515625,
+      "extinct_runs": 0
+    }
+  ],
+  "references": {
+    "latent_paths_checked": [
+      8,
+      19683
+    ],
+    "exact_population_laws_checked": 18
+  }
+}
